@@ -1,0 +1,23 @@
+Documents:
+
+to delete this file is no longer located error::
+rd /s "\\?\path hit enter
+give Yes to delete.
+
+change server name:
+
+Rename-Computer -ComputerName "IN-CORP01" -NewName "IN-CORP02" -Restart
+
+Install Jenkins server:
+
+https://www.google.com/search?q=install+jenkins+on+centos+7&sca_esv=581835084&rlz=1C[…]mtcCCAxUQSGwGHaFlBQsQ_AUoAXoECAIQAw&biw=1707&bih=775&dpr=1.13
+
+Group Policy:
+
+https://www.google.com/search?q=group+policy+to+overwrite+the+host+file+in+windows&r[…]IBBAhGAoYoAHSAQkyMTQyOGowajSoAgCwAgA&sourceid=chrome&ie=UTF-8
+
+Quote:
+
+Good life is a prison, stay unsettled:v:
+
+
